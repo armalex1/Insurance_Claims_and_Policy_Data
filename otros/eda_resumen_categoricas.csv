@@ -1,0 +1,20 @@
+variable,n_unique,top_1,top_2,top_3,top_4,top_5,top_6,top_7,top_8,top_9,top_10
+Behavioral Data,5,policy3 (15761),policy1 (10748),policy2 (10729),policy5 (9450),policy4 (6815),,,,,
+Customer Preferences,5,Mail (11887),Email (11318),Text (11150),Phone (9959),In-Person Meeting (9189),,,,,
+Driving Record,5,Clean (15051),Major Violations (12060),DUI (9787),Minor Violations (8562),Accident (8043),,,,,
+Education Level,5,Associate Degree (12213),Doctorate (12103),High School Diploma (10607),Master's Degree (9366),Bachelor's Degree (9214),,,,,
+Gender,2,Male (27499),Female (26004),,,,,,,,
+Geographic Information,35,Lakshadweep (2140),Himachal Pradesh (1963),Bihar (1962),Haryana (1931),Arunachal Pradesh (1903),Gujarat (1895),Uttar Pradesh (1855),Uttarakhand (1758),Delhi (1756),Madhya Pradesh (1710)
+Insurance Products Owned,5,policy1 (13365),policy2 (11964),policy3 (10781),policy5 (10668),policy4 (6725),,,,,
+Interactions with Customer Service,5,Chat (14153),Mobile App (12419),Phone (9200),In-Person (9119),Email (8612),,,,,
+Life Events,5,Marriage (13463),Job Change (11400),Divorce (10229),Childbirth (9263),Retirement (9148),,,,,
+Marital Status,5,Married (13219),Divorced (13151),Single (9195),Widowed (9077),Separated (8861),,,,,
+Occupation,9,Salesperson (7919),Entrepreneur (6636),Teacher (5906),Manager (5803),Lawyer (5775),Engineer (5704),Artist (5666),Doctor (5573),Nurse (4521),
+Policy Renewal Date,288,2024-01-12 00:00:00 (359),2023-08-09 00:00:00 (354),2024-02-05 00:00:00 (342),2024-03-09 00:00:00 (310),2023-09-12 00:00:00 (281),2023-02-06 00:00:00 (280),2023-11-09 00:00:00 (254),2024-01-02 00:00:00 (247),2023-07-05 00:00:00 (245),2023-03-12 00:00:00 (225)
+Policy Start Date,864,2018-06-01 00:00:00 (804),2022-04-05 00:00:00 (95),2022-09-05 00:00:00 (92),2022-01-10 00:00:00 (88),2018-06-11 00:00:00 (83),2021-08-01 00:00:00 (82),2023-08-06 00:00:00 (81),2018-10-03 00:00:00 (78),2022-12-01 00:00:00 (77),2022-02-08 00:00:00 (77)
+Policy Type,4,Group (18255),Business (13986),Family (12424),Individual (8838),,,,,,
+Preferred Communication Channel,5,In-Person Meeting (14311),Phone (11872),Mail (10429),Email (8803),Text (8088),,,,,
+Preferred Contact Time,5,Weekends (14092),Morning (13768),Evening (9408),Afternoon (9135),Anytime (7100),,,,,
+Preferred Language,5,German (14452),French (13362),English (9587),Mandarin (8358),Spanish (7744),,,,,
+Purchase History,864,2018-03-12 00:00:00 (173),2022-03-11 00:00:00 (82),2018-12-02 00:00:00 (82),2023-01-10 00:00:00 (80),2020-05-10 00:00:00 (76),2019-09-11 00:00:00 (72),2022-05-10 00:00:00 (70),2022-02-03 00:00:00 (67),2021-09-12 00:00:00 (66),2019-02-02 00:00:00 (64)
+Segmentation Group,5,Segment5 (13976),Segment2 (11442),Segment4 (10125),Segment3 (9277),Segment1 (8683),,,,,

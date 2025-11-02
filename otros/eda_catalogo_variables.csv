@@ -1,0 +1,31 @@
+variable,dtype,null_pct,n_unique,sample
+Age,int64,0.0,53,23
+Behavioral Data,object,0.0,5,policy5
+Claim History,int64,0.0,6,5
+Coverage Amount,int64,0.0,51765,366603
+Credit Score,int64,0.0,351,728
+Customer ID,int64,0.0,40259,84966
+Customer Preferences,object,0.0,5,Email
+Deductible,int64,0.0,1900,1604
+Driving Record,object,0.0,5,DUI
+Education Level,object,0.0,5,Associate Degree
+Gender,object,0.0,2,Female
+Geographic Information,object,0.0,35,Mizoram
+Income Level,int64,0.0,42779,70541
+Insurance Products Owned,object,0.0,5,policy2
+Interactions with Customer Service,object,0.0,5,Phone
+Life Events,object,0.0,5,Job Change
+Location,int64,0.0,38826,37534
+Marital Status,object,0.0,5,Married
+Occupation,object,0.0,9,Entrepreneur
+Policy Renewal Date,datetime64[ns],55.7894,288,2023-12-03 00:00:00
+Policy Start Date,datetime64[ns],56.2623,864,2023-08-01 00:00:00
+Policy Type,object,0.0,4,Group
+Preferred Communication Channel,object,0.0,5,In-Person Meeting
+Preferred Contact Time,object,0.0,5,Afternoon
+Preferred Language,object,0.0,5,English
+Premium Amount,int64,0.0,4460,2749
+Previous Claims History,int64,0.0,4,3
+Purchase History,datetime64[ns],57.5818,864,2018-04-10 00:00:00
+Risk Profile,int64,0.0,4,1
+Segmentation Group,object,0.0,5,Segment5

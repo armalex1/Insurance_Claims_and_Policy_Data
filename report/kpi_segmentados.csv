@@ -1,0 +1,10 @@
+segment,claim_rate,kpi_name
+0,0.8095,claim_rate_by_risk_profile
+3,0.7946,claim_rate_by_risk_profile
+1,0.7845,claim_rate_by_risk_profile
+2,0.772,claim_rate_by_risk_profile
+Alto,0.7973,claim_rate_by_credit_risk_bin
+Muy Bajo,0.7959,claim_rate_by_credit_risk_bin
+Bajo,0.7898,claim_rate_by_credit_risk_bin
+Medio,0.7855,claim_rate_by_credit_risk_bin
+Muy Alto,0.7852,claim_rate_by_credit_risk_bin

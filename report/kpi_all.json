@@ -1,0 +1,27 @@
+{
+    "global": {
+        "total_policies": 53503,
+        "total_claims": 42301,
+        "claim_rate": 0.7906,
+        "avg_premium": 3023.7,
+        "avg_claim_amount": 2.52,
+        "total_premium": 161777152,
+        "total_claims_amount": 134955,
+        "loss_ratio": 0.0008
+    },
+    "segmentados": {
+        "claim_rate_by_risk_profile": {
+            "0": 0.8095,
+            "3": 0.7946,
+            "1": 0.7845,
+            "2": 0.772
+        },
+        "claim_rate_by_credit_risk_bin": {
+            "Alto": 0.7973,
+            "Muy Bajo": 0.7959,
+            "Bajo": 0.7898,
+            "Medio": 0.7855,
+            "Muy Alto": 0.7852
+        }
+    }
+}

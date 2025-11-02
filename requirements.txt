@@ -1,0 +1,51 @@
+# ==========================================================
+# Insurance Data – Business Intelligence & AI (CEI)
+# Autor: Armando José Vegas Caldera
+# Proyecto: Insurance_Claims_and_Policy_Data
+# Versión: 1.0
+# ----------------------------------------------------------
+# Requerimientos del entorno virtual (venv)
+# Incluye librerías de análisis, visualización, modelado
+# predictivo, explicabilidad (SHAP) y evaluación CEI.
+# ==========================================================
+
+
+# --- CORE DATA ANALYSIS ---
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+scipy>=1.11.0
+
+# --- DATA PROCESSING & BALANCING ---
+imblearn>=0.0
+imbalanced-learn>=0.12.0   # Para SMOTE, RandomUnderSampler, etc.
+
+# --- VISUALIZATION ---
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.22.0             # Visualización interactiva (opcional CEI Dashboard)
+
+# --- MACHINE LEARNING MODELS ---
+lightgbm>=4.3.0            # GPU/CPU autodetect
+xgboost>=2.1.1             # GPU/CPU autodetect
+shap>=0.45.0               # Interpretabilidad de modelos (SHAP values)
+
+# --- PIPELINE SUPPORT ---
+joblib>=1.4.2              # Serialización de modelos
+tqdm>=4.66.0               # Barras de progreso (entrenamiento)
+
+# --- NOTEBOOK / DEVELOPMENT ---
+jupyter>=1.0.0
+notebook>=7.1.0
+ipykernel>=6.29.0
+ipywidgets>=8.1.0
+jupytext>=1.16.0
+
+# --- LOGGING & CONFIGURATION ---
+python-dotenv>=1.0.1       # Manejo de variables de entorno
+rich>=13.7.0               # Logs enriquecidos (con colores en consola)
+colorlog>=6.8.2            # Logging estructurado para CEI
+
+# --- OPTIONAL (MODEL EVALUATION & DASHBOARD) ---
+mlflow>=2.16.0             # Seguimiento de experimentos (opcional CEI)
+dash>=2.17.0               # Dashboard de visualización CEI

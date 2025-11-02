@@ -1,0 +1,135 @@
+{
+    "global": {
+        "total_policies": 53503,
+        "total_claims": 42301,
+        "claim_rate": 0.7906,
+        "avg_premium": 3023.7,
+        "avg_coverage": 492580.79,
+        "avg_deductible": 1115.66
+    },
+    "segments": {
+        "Risk Profile": [
+            {
+                "Risk Profile": 0,
+                "total_policies": 11405,
+                "total_claims": 9232,
+                "claim_rate": 0.8095,
+                "avg_premium": 3040.94,
+                "avg_coverage": 493573.14,
+                "avg_deductible": 1109.94
+            },
+            {
+                "Risk Profile": 1,
+                "total_policies": 15393,
+                "total_claims": 12076,
+                "claim_rate": 0.7845,
+                "avg_premium": 2962.64,
+                "avg_coverage": 489409.46,
+                "avg_deductible": 1111.57
+            },
+            {
+                "Risk Profile": 2,
+                "total_policies": 10058,
+                "total_claims": 7765,
+                "claim_rate": 0.772,
+                "avg_premium": 3037.48,
+                "avg_coverage": 484629.65,
+                "avg_deductible": 1127.85
+            },
+            {
+                "Risk Profile": 3,
+                "total_policies": 16647,
+                "total_claims": 13228,
+                "claim_rate": 0.7946,
+                "avg_premium": 3060.03,
+                "avg_coverage": 499637.38,
+                "avg_deductible": 1116.0
+            }
+        ],
+        "credit_risk_bin": [
+            {
+                "credit_risk_bin": "Alto",
+                "total_policies": 7394,
+                "total_claims": 5895,
+                "claim_rate": 0.7973,
+                "avg_premium": 3015.24,
+                "avg_coverage": 492767.71,
+                "avg_deductible": 1119.35
+            },
+            {
+                "credit_risk_bin": "Bajo",
+                "total_policies": 14876,
+                "total_claims": 11749,
+                "claim_rate": 0.7898,
+                "avg_premium": 3026.64,
+                "avg_coverage": 486628.61,
+                "avg_deductible": 1105.04
+            },
+            {
+                "credit_risk_bin": "Medio",
+                "total_policies": 11322,
+                "total_claims": 8893,
+                "claim_rate": 0.7855,
+                "avg_premium": 3039.34,
+                "avg_coverage": 494909.91,
+                "avg_deductible": 1108.66
+            },
+            {
+                "credit_risk_bin": "Muy Alto",
+                "total_policies": 7792,
+                "total_claims": 6118,
+                "claim_rate": 0.7852,
+                "avg_premium": 2973.92,
+                "avg_coverage": 493648.73,
+                "avg_deductible": 1129.38
+            },
+            {
+                "credit_risk_bin": "Muy Bajo",
+                "total_policies": 12119,
+                "total_claims": 9646,
+                "claim_rate": 0.7959,
+                "avg_premium": 3042.66,
+                "avg_coverage": 496910.42,
+                "avg_deductible": 1124.17
+            }
+        ],
+        "Policy Type": [
+            {
+                "Policy Type": "Business",
+                "total_policies": 13986,
+                "total_claims": 11040,
+                "claim_rate": 0.7894,
+                "avg_premium": 3036.45,
+                "avg_coverage": 496806.82,
+                "avg_deductible": 1103.11
+            },
+            {
+                "Policy Type": "Family",
+                "total_policies": 12424,
+                "total_claims": 9788,
+                "claim_rate": 0.7878,
+                "avg_premium": 2964.37,
+                "avg_coverage": 484068.13,
+                "avg_deductible": 1129.55
+            },
+            {
+                "Policy Type": "Group",
+                "total_policies": 18255,
+                "total_claims": 14508,
+                "claim_rate": 0.7947,
+                "avg_premium": 3045.79,
+                "avg_coverage": 497402.6,
+                "avg_deductible": 1118.25
+            },
+            {
+                "Policy Type": "Individual",
+                "total_policies": 8838,
+                "total_claims": 6965,
+                "claim_rate": 0.7881,
+                "avg_premium": 3041.33,
+                "avg_coverage": 487900.3,
+                "avg_deductible": 1110.65
+            }
+        ]
+    }
+}
